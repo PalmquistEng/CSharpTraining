@@ -4,10 +4,12 @@
     {
         static void Main(string[] args)
         {
-            DriversDilemma.TestDriversDilemma();
+            
+            // Pangram
+            Pangram.TestPangram();
 
-
-
+            // Drivers dilemma
+            //DriversDilemma.TestDriversDilemma();
 
             // FizzBuss
             //Fizzbuss.TestFizzBuzz(0, 3, 7); // wrong input
