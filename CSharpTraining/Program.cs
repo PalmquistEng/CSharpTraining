@@ -4,9 +4,25 @@
     {
         static void Main(string[] args)
         {
-            
+            string exampleInput1 = 
+                "X\n" +
+                "XXE\n" +
+                "EOO\n" +
+                "OXX";
+            string exampleInput2 = 
+                "O\n" +
+                "OXX\n" +
+                "EOO\n" +
+                "OXX";
+
+            (TicTacToeAI.ChessBoard board, char player) = TicTacToeAI.SetupBoard(exampleInput2);
+            string result=TicTacToeAI.FindWinningMove(board, player);
+            Console.WriteLine(result);
+
+            //StudentGradebookManager.RunManager();
+
             // Pangram
-            Pangram.TestPangram();
+            //Pangram.TestPangram();
 
             // Drivers dilemma
             //DriversDilemma.TestDriversDilemma();

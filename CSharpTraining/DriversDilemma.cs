@@ -4,23 +4,23 @@ using System.Globalization;
 
 public struct Output
 {
-    public string PossibleYesNo;
-    public int Speed;
+    public string PossibleYesNo { get; set; }
+    public int Speed { get; set; }
 }
 
 public struct SpeedFuelEfficiency
 {
-    public int Speed; // miles per hour
-    public double FuelEfficiency; // miles per gallon
+    public int Speed { get; set; } // miles per hour
+    public double FuelEfficiency { get; set; } // miles per gallon
 }
 
 public struct Input
 {
-    public double TankCapacityC; // gallons
-    public double RateOfFuelLeakX; // gallons per hour
-    public double DistanceM; // miles to the next gas station
+    public double TankCapacityC { get; set; } // gallons
+    public double RateOfFuelLeakX { get; set; } // gallons per hour
+    public double DistanceM { get; set; } // miles to the next gas station
 
-    public SpeedFuelEfficiency[] FuelEfficiencySpeeds;
+    public SpeedFuelEfficiency[] FuelEfficiencySpeeds { get; set; }
 }
 
 public static class DriversDilemma
@@ -88,8 +88,8 @@ public static class DriversDilemma
             "75 16.9\n" +
             "80 15.8";
                 
-        Input input = DriversDilemma.ConvertTextInputToStructInput(testInput);
-        Output output = DriversDilemma.CanDriverReachGasStation(input);
+        Input input = ConvertTextInputToStructInput(testInput);
+        Output output = CanDriverReachGasStation(input);
         
         if (output.Speed > 0)
             Console.WriteLine(output.PossibleYesNo + " " + output.Speed);
